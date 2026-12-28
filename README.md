@@ -16,7 +16,7 @@ A hands-on Power BI project where I worked on cleaning raw data, building a Gala
 - Power Query
 - DAX
 
-## Project Structure
+## Data Model Architecture
 
 <img width="832" height="326" alt="image" src="https://github.com/user-attachments/assets/9b45c386-52f7-4089-bd5b-f089b1db01eb" />
 
